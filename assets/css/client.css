@@ -1,0 +1,9 @@
+body {
+    background-color: #f0f2f5;
+}
+
+.card {
+    border: none;
+    border-radius: .5rem;
+    box-shadow: 0 0 1.25rem rgba(31,45,61,.08);
+}
