@@ -42,7 +42,7 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // Base URL
-define('BASE_URL', '/SDRS/');
+define('BASE_URL', str_replace($_SERVER['DOCUMENT_ROOT'], '', realpath(__DIR__ . '/..')) . '/');
 
 // Timezone
 date_default_timezone_set('Asia/Dhaka');
